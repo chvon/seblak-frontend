@@ -74,6 +74,7 @@ public class MainView extends JFrame {
 
         comboMenu = new JComboBox<>();
         comboMenu.setFont(FONT_BASE);
+        comboMenu.setFocusable(false);
         spinLevel = new JSpinner(new SpinnerNumberModel(0, 0, 5, 1));
         spinPorsi = new JSpinner(new SpinnerNumberModel(1, 1, 20, 1));
         styleSpinner(spinLevel);
